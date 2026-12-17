@@ -94,4 +94,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/abhishekbhanusingh2007/leetcode/tree/master/1512-number-of-good-pairs) |
 | [3467-transform-array-by-parity](https://github.com/abhishekbhanusingh2007/leetcode/tree/master/3467-transform-array-by-parity) |
+## Depth-First Search
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/abhishekbhanusingh2007/leetcode/tree/master/0743-network-delay-time) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/abhishekbhanusingh2007/leetcode/tree/master/0743-network-delay-time) |
+## Graph Theory
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/abhishekbhanusingh2007/leetcode/tree/master/0743-network-delay-time) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/abhishekbhanusingh2007/leetcode/tree/master/0743-network-delay-time) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/abhishekbhanusingh2007/leetcode/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/abhishekbhanusingh2007/leetcode/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
